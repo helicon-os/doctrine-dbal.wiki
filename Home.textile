@@ -6,7 +6,5 @@ The Doctrine DBAL is an abstraction layer and access library for relational data
 
 h1. Links
 
-Issue Tracker: "JIRA":http://www.doctrine-project.org/jira/browse/DBAL
-The Doctrine Project development workflow: "Workflow":http://wiki.github.com/doctrine/doctrine2/workflow
-The Doctrine Project build process: "Build Process":http://wiki.github.com/doctrine/doctrine2/build-process
-The Doctrine Project dependency management: "Project Dependencies":http://wiki.github.com/doctrine/doctrine2/project-dependencies
+"Issue Tracker JIRA":http://www.doctrine-project.org/jira/browse/DBAL
+"Contributors and Collaborators Guide":http://www.doctrine-project.org/contribute.

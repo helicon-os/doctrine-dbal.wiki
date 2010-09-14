@@ -1,5 +1,11 @@
 Welcome to the Doctrine DBAL Wiki!
 
+h1. About
+
+The Doctrine DBAL is an abstraction layer and access library for relational databases. A thin layer on top of PDO with a lot of additional, horizontal functionality like an OO API for database schema introspection, modification and export.
+
+h1. Links
+
 Issue Tracker: "JIRA":http://www.doctrine-project.org/jira/browse/DBAL
 The Doctrine Project development workflow: "Workflow":http://wiki.github.com/doctrine/doctrine2/workflow
 The Doctrine Project build process: "Build Process":http://wiki.github.com/doctrine/doctrine2/build-process

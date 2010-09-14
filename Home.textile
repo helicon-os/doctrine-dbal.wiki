@@ -1,5 +1,6 @@
 Welcome to the Doctrine DBAL Wiki!
 
+Issue Tracker: "JIRA":http://www.doctrine-project.org/jira/browse/DBAL
 The Doctrine Project development workflow: "Workflow":http://wiki.github.com/doctrine/doctrine2/workflow
 The Doctrine Project build process: "Build Process":http://wiki.github.com/doctrine/doctrine2/build-process
 The Doctrine Project dependency management: "Project Dependencies":http://wiki.github.com/doctrine/doctrine2/project-dependencies

@@ -1,10 +1,6 @@
 Welcome to the Doctrine DBAL Wiki!
 
-h1. About
 
-The Doctrine DBAL is an abstraction layer and access library for relational databases. A thin layer on top of PDO with a lot of additional, horizontal functionality like an OO API for database schema introspection, modification and export.
+This is a development fork of the The Doctrine DBAL is an abstraction layer ("https://github.com/doctrine/dbal":https://github.com/doctrine/dbal) containing driver support for Firebird ("http://www.firebirdsql.org/":http://www.firebirdsql.org/), addressing the long standing feature request DBAL-95
 
-h1. Links
-
-"Issue Tracker JIRA":http://www.doctrine-project.org/jira/browse/DBAL
-"Contributors and Collaborators Guide":http://www.doctrine-project.org/contribute.
+The Doctrine Library with Firebird driver is available in branch DBAL-95-Firebird
